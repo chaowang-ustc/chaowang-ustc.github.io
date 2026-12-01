@@ -29,6 +29,14 @@ His research interests include data mining, personalized intelligent agents, lar
 
 ### 代表性论著
 
+- Yuxiang Li, Yixin Song, Dazhong Shen, **Chao Wang\***. SPA: A Structured Preference Attribution Framework for LLM-Based Explainable Recommendation. The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027) , 2027, accepted. (CCF A)
+
+- Lingfeng Liu, Hongyu Gu, Ying Sun, Shijin Wang, **Chao Wang\***. Revisiting Graph Collaborative Filtering: A Propagator-Conditioned Optimization Perspective. The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027) , 2027, accepted. (CCF A)
+
+- Gaozhe qi, Shijin Wang*, **Chao Wang\***. Target-Guided Denoising and Hierarchical Alignment for Sequential Recommendation. The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027) , 2027, accepted. (CCF A)
+
+- Yixin Song, Xiran He, Linjiang Chen, Jun Jiang, **Chao Wang\***. CodeSpec: Interpretable Spectrum-to-Molecular-Graph Translation via Dual Codebooks. The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027) , 2027, accepted. (CCF A)
+
 - Sulei Hu, Xingao Gong, Duyu Chen, Jingguo Li, Qiyu Kang, Yongliang Jiang, Chenhui Peng, Shoucong Ning, Qiangqiang Gu, Jinzhe Zeng, **Chao Wang**, Fuli Feng. From Multiscale Emergence to Testable Intervention. Precision Chemistry, 2026, accepted. (JCR Q1)
 
 - Hui Liao, Chuan Qin, Yongwen Ren, Hao Li, Zhenya Huang, Yanyong Zhang, **Chao Wang\***. VERDICT: Verifiable Evolving Reasoning with Directive-Informed Collegial Teams for Legal Judgment Prediction. The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP Fingdings 2026), 2026, accepted.
