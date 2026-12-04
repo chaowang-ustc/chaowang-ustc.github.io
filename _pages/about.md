@@ -29,6 +29,8 @@ His research interests include data mining, personalized intelligent agents, rec
 
 ### 代表性论著
 
+- Tianfu Wang, Xichong Zhang, Qilin Fan, **Chao Wang\***, Chuan Qin, Liwei Deng, Junyang Wang, Wei Wu, Zhengyu Hu, Li Shen, Hui Xiong*. CONAL: Towards Constraint-aware Learning for Resource Allocation in NFV-enabled Networks. IEEE Transactions on Mobile Computing (IEEE TMC), 2026, accepted. (CCF A)
+
 - Yuxiang Li, Yixin Song, Dazhong Shen, **Chao Wang\***. SPA: A Structured Preference Attribution Framework for LLM-Based Explainable Recommendation. The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027) , 2027, accepted. (CCF A)
 
 - Lingfeng Liu, Hongyu Gu, Ying Sun, Shijin Wang, **Chao Wang\***. Revisiting Graph Collaborative Filtering: A Propagator-Conditioned Optimization Perspective. The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027) , 2027, accepted. (CCF A)
