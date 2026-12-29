@@ -49,8 +49,6 @@ His research interests include data mining, personalized intelligent agents, rec
 
 - Zhiheng Song, Jingshuai Zhang, Chuan Qin, **Chao Wang**, Chao Chen, Longfei Xu, Kaikui Liu, Xiangxiang Chu, Hengshu Zhu. MobilityBench: A Benchmark for Evaluating Route-Planning Agents in Real-World Mobility Scenarios. 32nd SIGKDD Conference on Knowledge Discovery and Data Mining (KDD-2026), 2026, accepted. (CCF A)
 
-- Junjie Meng, Ranxu zhang, Zian Zhang, Shujun Liu, Xiaoning Qi, Xiaozhou Xu, Yanyong Zhang, Hui Xiong, **Chao Wang\***. CEDAR: Controlled and Event-Driven Demand Forecasting via Residual Decomposition. 32nd SIGKDD Conference on Knowledge Discovery and Data Mining (KDD-2026), 2026, accepted. (CCF A)
-
 - Yunqian Yang, Qi Zhang, Shijin Wang, Yanyong Zhang, **Chao Wang\***. CoGen: A Two-Stage Unified Multi-modal Framework for Bundle Construction via Discrete Semantics Transfer. 32nd SIGKDD Conference on Knowledge Discovery and Data Mining (KDD-2026), 2026, accepted. (CCF A)
 
 - Jin Li, Yaming Guo, Shenghao Gao, Xinlong Chen, Zuhao Xu, Ying Sun, **Chao Wang**, Hui Xiong. Low-cost Full Fine-tuning: Learning What to Update for LLMs. Forty-third International Conference on Machine Learning (ICML-2026), 2026, accepted. (CCF A)
